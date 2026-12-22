@@ -5,9 +5,14 @@
 [![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c/wnfxZ31/makefun-printer-orange-light/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c)
 
 
-> I smelled your 40-page thesis due at 9, so I ate page 39, blinked orange, and demanded cyan — a color your black-and-white document has never met.
+> I smelled your 40-page thesis due at 9, so I ate page 39, blinked
+> orange, and demanded cyan — a color your black-and-white document has
+> never met.
 
-146 of 160 characters. Printers do not fail randomly; they fail at maximum inconvenience, and the line is built on that petty truth. It stacks three concrete details — the 9 a.m. deadline, page 39 of 40, the orange blink — before the back-half punchline: demanding cyan from a black-and-white thesis. First person makes it a confession, not a complaint.
+The machine voice is specific, not generic: it knew the deadline, it
+picked the second-to-last page (maximum damage, minimum suspicion), and
+its ransom demand is a color the document never used. Anyone who has
+met the orange light at 8:47 a.m. has met this printer.
 
 ## Run
 
@@ -15,8 +20,8 @@
 python3 main.py
 ```
 
-Writes the entry to `/output/entry.txt` (asserting the 160-character limit
-first) and prints it.
+Writes the excuse to `/output/entry.txt` after asserting the
+160-character single-line gate, and prints it with its count.
 
 ---
 
